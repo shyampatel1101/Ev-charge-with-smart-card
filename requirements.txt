@@ -1,0 +1,18 @@
+Django==6.0.7
+django-htmx==1.28.0
+djangorestframework==3.17.1
+pillow==12.1.1
+qrcode==8.2
+requests==2.33.1
+
+# MySQL driver for WAMP's MySQL server.
+# On Windows, mysqlclient usually installs fine with a prebuilt wheel:
+#   pip install mysqlclient
+# If that fails (missing build tools), you don't need to do anything extra —
+# manage.py already falls back to PyMySQL automatically if mysqlclient isn't
+# importable. Just make sure PyMySQL is installed (it's listed below).
+mysqlclient==2.2.7 ; sys_platform == "win32"
+PyMySQL==1.2.0
+
+# Optional — only needed if you enable Twilio SMS OTP delivery
+# twilio==9.3.0
